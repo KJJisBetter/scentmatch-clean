@@ -1,0 +1,5 @@
+# ScentMatch Mission (Lite)
+
+ScentMatch is an AI-powered fragrance discovery platform that helps fragrance beginners and enthusiasts find their perfect scents through personalized recommendations and affordable sampling, eliminating expensive blind purchases and fragrance decision paralysis.
+
+ScentMatch solves the expensive blind purchase problem in fragrance shopping by combining AI-powered personality matching with a sample-first business model. Our primary users are fragrance beginners (70%) who are overwhelmed by choice complexity and afraid of costly mistakes, plus fragrance enthusiasts (30%) seeking sophisticated discoveries. Our key differentiator is intelligent recommendation technology that maps individual personality traits to fragrance preferences, paired with affordable sampling that reduces financial risk before full-bottle commitments.
